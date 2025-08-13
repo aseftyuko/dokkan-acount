@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejoins notre serveur Discord !</title>
+    <meta name="description" content="Rejoins notre serveur Discord pour discuter, jouer et rencontrer de nouvelles personnes ! Respect, entraide et fun garantis.">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #7289da, #99aab5);
+            color: #fff;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        .discord-button {
+            display: inline-block;
+            background-color: #5865F2;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.5em;
+            border: none;
+            border-radius: 10px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .discord-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: rgba(0,0,0,0.2);
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rejoins notre communauté Discord !</h1>
+        <p>Discuter, jouer et partager tes passions avec des membres respectueux et actifs.</p>
+        <a class="discord-button" href="https://discord.gg/rfNP8EFM" target="_blank">Rejoindre maintenant</a>
+    </header>
+
+    <section id="rules">
+        <h2>Règles du serveur</h2>
+        <ul>
+            <li>Respect avant tout : pas d’insultes, racisme, sexisme ou propos haineux.</li>
+            <li>Aucun harcèlement ou intimidation.</li>
+            <li>Pas de spam ou flood de messages, réactions ou liens.</li>
+            <li>Pas de contenu NSFW ou choquant.</li>
+            <li>Pas de publicité sans autorisation.</li>
+            <li>Utilise les salons correctement selon leur catégorie.</li>
+            <li>Respecte l’équipe de modération.</li>
+        </ul>
+    </section>
+
+    <section id="team">
+        <h2>Notre équipe</h2>
+        <ul>
+            <li>Admins : Gestion globale et modération.</li>
+            <li>Modérateurs : Veillent au respect des règles.</li>
+            <li>Animateurs : Organisent les événements et jeux.</li>
+        </ul>
+    </section>
+
+    <section id="about">
+        <h2>À propos</h2>
+        <p>Notre serveur Discord est un espace sûr pour tous. Rejoins-nous pour discuter, t’entraider et participer à des événements fun !</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Serveur Discord - <a href="https://discord.gg/rfNP8EFM" target="_blank" style="color: #fff; text-decoration: underline;">Rejoindre le serveur</a>
+    </footer>
+</body>
+</html>
